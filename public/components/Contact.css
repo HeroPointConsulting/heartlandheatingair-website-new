@@ -1,0 +1,763 @@
+/* Contact Page Styles */
+
+/* Form Validation and Error Styles */
+.error-message {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  display: none;
+}
+
+.form-field input.error,
+.form-field select.error {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+}
+
+.form-field input.error:focus,
+.form-field select.error:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.2);
+}
+
+/* Success and Error Messages */
+.form-success,
+.form-error {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid;
+}
+
+.form-success {
+  border-left-color: #10b981;
+}
+
+.form-error {
+  border-left-color: #dc2626;
+}
+
+.success-content,
+.error-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.success-content i {
+  color: #10b981;
+  font-size: 1.5rem;
+  margin-top: 0.125rem;
+}
+
+.error-content i {
+  color: #dc2626;
+  font-size: 1.5rem;
+  margin-top: 0.125rem;
+}
+
+.success-content h3,
+.error-content h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.success-content h3 {
+  color: #10b981;
+}
+
+.error-content h3 {
+  color: #dc2626;
+}
+
+.success-content p,
+.error-content p {
+  margin: 0;
+  color: var(--gray-600);
+  line-height: 1.5;
+}
+
+.error-content a {
+  color: var(--heartland-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.error-content a:hover {
+  text-decoration: underline;
+}
+
+/* Loading State */
+.submit-loading {
+  display: none;
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* reCAPTCHA Styling */
+.recaptcha-field {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.recaptcha-field .g-recaptcha {
+  transform: scale(0.9);
+  transform-origin: 0 0;
+}
+
+@media (max-width: 480px) {
+  .recaptcha-field .g-recaptcha {
+    transform: scale(0.8);
+  }
+}
+
+/* Quote Notifications */
+.quote-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  max-width: 400px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-left: 4px solid;
+  animation: slideInRight 0.3s ease-out;
+}
+
+.quote-notification.success {
+  border-left-color: #10b981;
+}
+
+.quote-notification.error {
+  border-left-color: #dc2626;
+}
+
+.notification-content {
+  padding: 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.notification-content i {
+  font-size: 1.25rem;
+  margin-top: 0.125rem;
+}
+
+.quote-notification.success .notification-content i {
+  color: #10b981;
+}
+
+.quote-notification.error .notification-content i {
+  color: #dc2626;
+}
+
+.notification-content h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.notification-content p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  line-height: 1.4;
+}
+
+.notification-content a {
+  color: var(--heartland-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.notification-content a:hover {
+  text-decoration: underline;
+}
+
+.notification-close {
+  background: none;
+  border: none;
+  color: var(--gray-400);
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: auto;
+  font-size: 0.875rem;
+}
+
+.notification-close:hover {
+  color: var(--gray-600);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Contact Header */
+.contact-header {
+  padding: 2rem 0;
+  background: var(--gray-50);
+}
+
+.contact-header-content {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-header-content h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--heartland-blue);
+}
+
+.contact-header-content p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--gray-600);
+}
+
+.emergency-contact {
+  margin-top: 1.5rem;
+}
+
+/* Emergency Button Styles */
+.btn-emergency {
+  background: var(--heartland-red);
+  color: white;
+  border: 2px solid var(--heartland-red);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-emergency:hover {
+  background: var(--heartland-red-hover);
+  border-color: var(--heartland-red-hover);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(190, 30, 45, 0.3);
+}
+
+.btn-emergency.btn-large {
+  padding: 0.875rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Contact Information Section */
+.contact-info-section {
+  padding: 3rem 0;
+  background: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contact Form */
+.contact-form-container {
+  background: var(--gray-50);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.contact-form-container h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--heartland-blue);
+  margin-bottom: 0.25rem;
+}
+
+.contact-form-container p {
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--gray-700);
+  font-size: 0.875rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: white;
+  color: var(--gray-800);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--heartland-blue);
+  box-shadow: 0 0 0 2px rgba(15, 46, 109, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.contact-form .btn-large {
+  padding: 0.875rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+/* Contact Details */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-card {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.contact-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--heartland-blue);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-card h3 i {
+  color: var(--heartland-red);
+}
+
+.contact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.contact-item strong {
+  color: var(--gray-700);
+  font-weight: 600;
+  min-width: 100px;
+}
+
+.contact-item a {
+  color: var(--heartland-blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-item a:hover {
+  color: var(--heartland-red);
+  text-decoration: underline;
+}
+
+.contact-item span {
+  color: var(--gray-600);
+  text-align: right;
+  flex: 1;
+}
+
+.emergency-note {
+  background: rgba(190, 30, 45, 0.08);
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.emergency-note strong {
+  color: var(--heartland-red);
+}
+
+/* Service Areas */
+.service-areas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.area-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.area-group strong {
+  color: var(--heartland-blue);
+  font-weight: 600;
+}
+
+.area-group span {
+  color: var(--gray-600);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* Trust Signals */
+.trust-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0;
+}
+
+.trust-item i {
+  color: var(--heartland-red);
+  width: 16px;
+  text-align: center;
+}
+
+.trust-item span {
+  color: var(--gray-700);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Emergency CTA Section */
+.emergency-cta {
+  padding: 2.5rem 0;
+  background: var(--gray-50);
+  text-align: center;
+}
+
+.emergency-cta h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--heartland-blue);
+  margin-bottom: 0.75rem;
+}
+
+.emergency-cta p {
+  font-size: 1rem;
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+}
+
+.emergency-cta .btn-emergency {
+  margin-bottom: 1rem;
+}
+
+.emergency-cta .btn-emergency:hover {
+  transform: translateY(-1px);
+}
+
+.cta-note {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  font-style: italic;
+}
+
+
+
+/* File Upload Styles */
+.file-upload-field {
+  margin: 1.5rem 0;
+}
+
+.file-upload-description {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-bottom: 1rem;
+  margin-top: 0.5rem;
+}
+
+.file-upload-container {
+  position: relative;
+}
+
+.file-upload-container input[type="file"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.file-upload-area {
+  border: 2px dashed var(--gray-300);
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  background: var(--gray-50);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.file-upload-area:hover,
+.file-upload-area.dragover {
+  border-color: var(--heartland-blue);
+  background: rgba(15, 46, 109, 0.05);
+}
+
+.file-upload-icon {
+  margin-bottom: 1rem;
+}
+
+.file-upload-icon i {
+  font-size: 2.5rem;
+  color: var(--gray-400);
+  transition: color 0.3s ease;
+}
+
+.file-upload-area:hover .file-upload-icon i,
+.file-upload-area.dragover .file-upload-icon i {
+  color: var(--heartland-blue);
+}
+
+.file-upload-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.upload-primary {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.upload-secondary {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.file-list {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.file-icon {
+  color: var(--heartland-blue);
+  font-size: 1rem;
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.file-name {
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.file-size {
+  color: var(--gray-500);
+  font-size: 0.75rem;
+}
+
+.file-remove {
+  background: none;
+  border: none;
+  color: var(--gray-400);
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.file-remove:hover {
+  color: var(--heartland-red);
+  background: rgba(220, 38, 38, 0.1);
+}
+
+.file-upload-error {
+  margin-top: 0.5rem;
+}
+
+/* File upload validation states */
+.file-upload-field input.error + .file-upload-area {
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.05);
+}
+
+.file-upload-field input.error + .file-upload-area .file-upload-icon i {
+  color: #dc2626;
+}
+
+/* Mobile responsive adjustments for file upload */
+@media (max-width: 768px) {
+  .file-upload-area {
+    padding: 1.5rem;
+  }
+  
+  .file-upload-icon i {
+    font-size: 2rem;
+  }
+  
+  .upload-primary {
+    font-size: 0.9rem;
+  }
+  
+  .upload-secondary {
+    font-size: 0.8rem;
+  }
+  
+  .file-item {
+    padding: 0.5rem;
+  }
+  
+  .file-info {
+    gap: 0.5rem;
+  }
+  
+  .file-details {
+    min-width: 0;
+  }
+  
+  .file-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-header-content h1 {
+    font-size: 2rem;
+  }
+
+  .contact-header-content p {
+    font-size: 0.875rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .contact-form-container {
+    padding: 1.5rem;
+  }
+
+  .contact-form-container h2 {
+    font-size: 1.375rem;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .contact-item strong {
+    min-width: auto;
+  }
+
+  .contact-item span {
+    text-align: left;
+  }
+
+  .emergency-cta h2 {
+    font-size: 1.5rem;
+  }
+
+
+}
+
+@media (max-width: 480px) {
+  .contact-header {
+    padding: 1.5rem 0;
+  }
+
+  .contact-header-content h1 {
+    font-size: 1.75rem;
+  }
+
+  .contact-form-container {
+    padding: 1.25rem;
+  }
+
+  .contact-card {
+    padding: 1rem;
+  }
+
+  .emergency-cta {
+    padding: 2rem 0;
+  }
+
+  .emergency-cta h2 {
+    font-size: 1.375rem;
+  }
+
+
+} 
